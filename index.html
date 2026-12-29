@@ -11,7 +11,7 @@
 <meta property="og:url" content="https://nicoleyesteban.com/">
 <meta property="og:site_name" content="Nicole &amp; Esteban">
 <meta property="og:title" content="Nicole &amp; Esteban · 17 de abril de 2027">
-<meta property="og:description" content="¡Nos casamos! Toda la información de nuestra boda en Madrid.">
+<meta property="og:description" content="¡Nos casamos! · We’re getting married! — Madrid, 17.04.2027">
 <meta property="og:locale" content="es_ES">
 <meta property="og:image" content="https://nicoleyesteban.com/og.jpg?v=2">
 <meta property="og:image:secure_url" content="https://nicoleyesteban.com/og.jpg?v=2">
@@ -74,7 +74,14 @@ nav.scrolled{background:rgba(244,238,230,.94);backdrop-filter:blur(10px);-webkit
 nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
 .mono{font-family:var(--serif);font-size:26px;font-weight:400;text-decoration:none;letter-spacing:.02em;color:var(--ink)}
 .mono span{font-style:italic;color:var(--terra);margin:0 2px}
-.navlinks{display:flex;gap:30px;list-style:none}
+.navlinks{display:flex;gap:30px;list-style:none;margin-left:auto}
+.lang{display:flex;align-items:center;margin-left:30px;font-size:11px;color:var(--camel)}
+.lang button{-webkit-appearance:none;appearance:none;background:none;border:0;cursor:pointer;font-family:var(--sans);font-size:11px;font-weight:400;letter-spacing:.16em;color:var(--ink-soft);padding:0 6px 0 8px;min-height:44px;min-width:40px;position:relative;touch-action:manipulation;transition:color .25s}
+.lang button[aria-pressed="true"]{color:var(--terra)}
+.lang button[aria-pressed="true"]::after{content:"";position:absolute;left:9px;right:8px;bottom:11px;height:1px;background:var(--terra)}
+.lang button:focus{outline:none}.lang button:focus-visible{outline:2px solid var(--terra);outline-offset:-4px}
+@media (hover:hover){.lang button:hover{color:var(--terra)}}
+html[lang^="en"] .sheet-opt.first span::after{content:"Recommended"}
 .navlinks a{font-size:11px;letter-spacing:.24em;text-transform:uppercase;text-decoration:none;color:var(--ink-soft);transition:color .3s}
 .navlinks a:hover{color:var(--terra)}
 .burger{display:none;background:none;border:0;width:36px;height:36px;cursor:pointer;position:relative}
@@ -286,6 +293,7 @@ footer .tiny{margin-top:60px;font-size:11px;letter-spacing:.2em;text-transform:u
   .navlinks a{display:flex;align-items:baseline;justify-content:space-between;padding:17px 0;font-family:var(--serif);font-size:30px;letter-spacing:0;text-transform:none;color:var(--ink)}
   .navlinks a::after{content:"→";font-family:var(--sans);font-size:16px;color:var(--terra)}
   .burger{display:block;width:44px;height:44px;margin-right:-8px}
+  .lang{margin-left:auto;margin-right:4px}
   .burger i{left:10px;right:10px}.burger i:nth-child(1){top:17px}.burger i:nth-child(2){top:26px}
   .events{grid-template-columns:1fr}
   .event,.event + .event{padding:36px 0;border-right:0;border-bottom:1px solid var(--line)}
@@ -387,13 +395,16 @@ footer .tiny{margin-top:60px;font-size:11px;letter-spacing:.2em;text-transform:u
   <div class="wrap">
     <a href="#inicio" class="mono" aria-label="Inicio">N<span>&amp;</span>E</a>
     <ul class="navlinks" id="navlinks">
-      <li><a href="#celebracion">La boda</a></li>
-      <li><a href="#confirmar">Confirmar</a></li>
-      <li><a href="#alojamiento">Hospedaje</a></li>
-      <li><a href="#belleza">Peinado y maquillaje</a></li>
-      <li><a href="#ruta">Nuestra ruta</a></li>
-      <li><a href="#regalos">Regalos</a></li>
+      <li><a data-i18n="t1" href="#celebracion">La boda</a></li>
+      <li><a data-i18n="t2" href="#confirmar">Confirmar</a></li>
+      <li><a data-i18n="t3" href="#alojamiento">Hospedaje</a></li>
+      <li><a data-i18n="t4" href="#belleza">Peinado y maquillaje</a></li>
+      <li><a data-i18n="t5" href="#ruta">Nuestra ruta</a></li>
+      <li><a data-i18n="t6" href="#regalos">Regalos</a></li>
     </ul>
+    <div class="lang" role="group" aria-label="Idioma / Language">
+      <button type="button" data-lang="es" aria-pressed="true" lang="es">ES</button><span aria-hidden="true">/</span><button type="button" data-lang="en" aria-pressed="false" lang="en">EN</button>
+    </div>
     <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false"><i></i><i></i></button>
   </div>
 </nav>
@@ -401,30 +412,30 @@ footer .tiny{margin-top:60px;font-size:11px;letter-spacing:.2em;text-transform:u
 <header class="hero" id="inicio">
   <div class="wrap">
     <div>
-      <p class="eyebrow rv">¡Nos casamos!</p>
+      <p data-i18n="t7" class="eyebrow rv">¡Nos casamos!</p>
       <h1 class="rv d1">Nicole<span class="amp">&amp;</span>Esteban</h1>
-      <p class="sub rv d2">De México a Madrid, con todo nuestro amor.</p>
+      <p data-i18n="t8" class="sub rv d2">De México a Madrid, con todo nuestro amor.</p>
       <div class="meta rv d2">
-        <span><b>Sábado</b> 17 de abril de 2027</span>
-        <span><b>Madrid</b>, España</span>
+        <span data-i18n="t9"><b>Sábado</b> 17 de abril de 2027</span>
+        <span data-i18n="t10"><b>Madrid</b>, España</span>
       </div>
-      <div class="hero-date-m rv d2"><b>17·04</b><span><strong>Sábado</strong> · 2027<br>Madrid, España</span></div>
+      <div class="hero-date-m rv d2"><b>17·04</b><span data-i18n="t11"><strong>Sábado</strong> · 2027<br>Madrid, España</span></div>
       <div class="countdown rv d3" id="countdown" aria-label="Cuenta atrás">
-        <div><b id="cd-d">—</b><span>Días</span></div>
-        <div><b id="cd-h">—</b><span>Horas</span></div>
-        <div><b id="cd-m">—</b><span>Minutos</span></div>
-        <div><b id="cd-s">—</b><span>Segundos</span></div>
+        <div><b id="cd-d">—</b><span data-i18n="t12">Días</span></div>
+        <div><b id="cd-h">—</b><span data-i18n="t13">Horas</span></div>
+        <div><b id="cd-m">—</b><span data-i18n="t14">Minutos</span></div>
+        <div><b id="cd-s">—</b><span data-i18n="t15">Segundos</span></div>
       </div>
     </div>
-    <div class="date-stack rv d1" aria-hidden="true">17<br>04<small>Dos mil veintisiete</small></div>
+    <div class="date-stack rv d1" aria-hidden="true">17<br>04<small data-i18n="t16">Dos mil veintisiete</small></div>
   </div>
   <div class="scroll-cue" aria-hidden="true"></div>
 </header>
 
 <section class="intro">
   <div class="wrap">
-    <div class="flags rv">México · Madrid</div>
-    <p class="quote rv d1">Nos conocimos en Madrid y aquí queremos celebrarlo. Nada nos haría más felices que <em>tenerlos con nosotros</em> en este día tan especial.</p>
+    <div data-i18n="t17" class="flags rv">México · Madrid</div>
+    <p data-i18n="t18" class="quote rv d1">Nos conocimos en Madrid y aquí queremos celebrarlo. Nada nos haría más felices que <em>tenerlos con nosotros</em> en este día tan especial.</p>
     <p class="sign rv d2">Nicole &amp; Esteban</p>
   </div>
 </section>
@@ -433,43 +444,43 @@ footer .tiny{margin-top:60px;font-size:11px;letter-spacing:.2em;text-transform:u
   <div class="wrap">
     <div class="events-head">
       <div>
-        <p class="eyebrow rv">Fecha y lugar</p>
-        <h2 class="rv d1">Dos días para <em>celebrar</em></h2>
+        <p data-i18n="t19" class="eyebrow rv">Fecha y lugar</p>
+        <h2 data-i18n="t20" class="rv d1">Dos días para <em>celebrar</em></h2>
       </div>
-      <p class="lead rv d2">El jueves los esperamos en un rompehielos para conocernos y brindar juntos, y el sábado nos damos el «sí, acepto».</p>
+      <p data-i18n="t21" class="lead rv d2">El jueves los esperamos en un rompehielos para conocernos y brindar juntos, y el sábado nos damos el «sí, acepto».</p>
     </div>
 
     <div class="events">
       <article class="event rv">
-        <p class="day">Jueves · 15 de abril</p>
-        <h3 class="day-title">Rompehielos</h3>
+        <p data-i18n="t22" class="day">Jueves · 15 de abril</p>
+        <h3 data-i18n="t23" class="day-title">Rompehielos</h3>
         <div class="moment">
           <p class="time">19:30</p>
-          <p>Una noche para brindar, conocernos y empezar la fiesta.</p>
-          <p class="tbd">Lugar por confirmar</p>
+          <p data-i18n="t24">Una noche para brindar, conocernos y empezar la fiesta.</p>
+          <p data-i18n="t25" class="tbd">Lugar por confirmar</p>
         </div>
       </article>
       <article class="event rv d1">
-        <p class="day">Sábado · 17 de abril</p>
-        <h3 class="day-title">La boda</h3>
+        <p data-i18n="t26" class="day">Sábado · 17 de abril</p>
+        <h3 data-i18n="t1" class="day-title">La boda</h3>
         <div class="moments">
           <div class="moment">
             <p class="time">12:30</p>
-            <h4>Misa</h4>
+            <h4 data-i18n="t27">Misa</h4>
             <p>Parroquia de La Milagrosa<br>Calle García de Paredes, 45 · Chamberí, 28010 Madrid</p>
-            <p class="officiant">Impartiendo la Bendición Nupcial, el <span>Padre Don Nicolás de Luján Said</span></p>
+            <p data-i18n="t28" class="officiant">Impartiendo la Bendición Nupcial, el <span>Padre Don Nicolás de Luján Said</span></p>
             <div class="event-actions">
-              <a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Parroquia+de+la+Milagrosa%2C+Calle+de+Garc%C3%ADa+de+Paredes+45%2C+28010+Madrid" target="_blank" rel="noopener">Cómo llegar</a>
-              <button type="button" class="link cal-open" data-cal="misa">Agregar al calendario</button>
+              <a data-i18n="t29" class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Parroquia+de+la+Milagrosa%2C+Calle+de+Garc%C3%ADa+de+Paredes+45%2C+28010+Madrid" target="_blank" rel="noopener">Cómo llegar</a>
+              <button data-i18n="t30" type="button" class="link cal-open" data-cal="misa">Agregar al calendario</button>
             </div>
           </div>
           <div class="moment">
-            <p class="time">Después</p>
-            <h4>Celebración</h4>
+            <p data-i18n="t31" class="time">Después</p>
+            <h4 data-i18n="t32">Celebración</h4>
             <p>La Quinta del Jarama<br>A-1, Carretera de Burgos, km 26 · 28702 Madrid</p>
             <div class="event-actions">
-              <a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=La+Quinta+del+Jarama%2C+A-1+km+26%2C+28702+San+Sebasti%C3%A1n+de+los+Reyes%2C+Madrid" target="_blank" rel="noopener">Cómo llegar</a>
-              <button type="button" class="link cal-open" data-cal="fiesta">Agregar al calendario</button>
+              <a data-i18n="t29" class="link" href="https://www.google.com/maps/search/?api=1&amp;query=La+Quinta+del+Jarama%2C+A-1+km+26%2C+28702+San+Sebasti%C3%A1n+de+los+Reyes%2C+Madrid" target="_blank" rel="noopener">Cómo llegar</a>
+              <button data-i18n="t30" type="button" class="link cal-open" data-cal="fiesta">Agregar al calendario</button>
             </div>
           </div>
         </div>
@@ -481,7 +492,7 @@ footer .tiny{margin-top:60px;font-size:11px;letter-spacing:.2em;text-transform:u
         <p class="eyebrow">Dress code</p>
         <h3>Formal</h3>
       </div>
-      <p>Queremos verlos muy guapos. En Madrid, a mediados de abril, las noches pueden ser frescas: un abrigo o un chal ligero nunca está de más.</p>
+      <p data-i18n="t33">Queremos verlos muy guapos. En Madrid, a mediados de abril, las noches pueden ser frescas: un abrigo o un chal ligero nunca está de más.</p>
     </div>
   </div>
 </section>
@@ -489,53 +500,53 @@ footer .tiny{margin-top:60px;font-size:11px;letter-spacing:.2em;text-transform:u
 <section class="rsvp" id="confirmar">
   <div class="wrap">
     <div>
-      <p class="eyebrow rv">Confirmación</p>
-      <h2 class="rv d1">¿Nos <em>acompaña</em>?</h2>
-      <p class="lead rv d2">Nos ayudaría muchísimo saber lo antes posible si podrá acompañarnos. Por favor, llene el formulario por cada invitado.</p>
-      <div class="deadline rv d3">Confirme antes del<b>1 de febrero de 2027</b></div>
+      <p data-i18n="t34" class="eyebrow rv">Confirmación</p>
+      <h2 data-i18n="t35" class="rv d1">¿Nos <em>acompaña</em>?</h2>
+      <p data-i18n="t36" class="lead rv d2">Nos ayudaría muchísimo saber lo antes posible si podrá acompañarnos. Por favor, llene el formulario por cada invitado.</p>
+      <div data-i18n="t37" class="deadline rv d3">Confirme antes del<b>1 de febrero de 2027</b></div>
     </div>
 
     <div>
       <form id="rsvp-form" class="rv d1" novalidate>
         <div class="field">
-          <label for="f-nombre">Nombre y apellido</label>
+          <label data-i18n="t38" for="f-nombre">Nombre y apellido</label>
           <input type="text" id="f-nombre" name="nombre" placeholder="Su nombre completo" required autocomplete="name" autocapitalize="words">
         </div>
         <div class="field">
-          <label for="f-email">Correo electrónico</label>
+          <label data-i18n="t39" for="f-email">Correo electrónico</label>
           <input type="email" id="f-email" name="email" placeholder="su@correo.com" required autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false">
         </div>
         <fieldset class="field">
-          <legend>¿Asistirá a la boda?</legend>
+          <legend data-i18n="t40">¿Asistirá a la boda?</legend>
           <div class="choices">
-            <input type="radio" name="boda" id="b-si" value="Sí, ahí estaré" required><label for="b-si">Sí, ahí estaré</label>
-            <input type="radio" name="boda" id="b-no" value="No podré ir"><label for="b-no">No podré ir</label>
+            <input type="radio" name="boda" id="b-si" value="Sí, ahí estaré" required><label data-i18n="t42" for="b-si">Sí, ahí estaré</label>
+            <input type="radio" name="boda" id="b-no" value="No podré ir"><label data-i18n="t43" for="b-no">No podré ir</label>
           </div>
         </fieldset>
         <fieldset class="field">
-          <legend>¿Asistirá al rompehielos?</legend>
+          <legend data-i18n="t41">¿Asistirá al rompehielos?</legend>
           <div class="choices">
-            <input type="radio" name="rompehielos" id="r-si" value="Sí, ahí estaré" required><label for="r-si">Sí, ahí estaré</label>
-            <input type="radio" name="rompehielos" id="r-no" value="No podré ir"><label for="r-no">No podré ir</label>
+            <input type="radio" name="rompehielos" id="r-si" value="Sí, ahí estaré" required><label data-i18n="t42" for="r-si">Sí, ahí estaré</label>
+            <input type="radio" name="rompehielos" id="r-no" value="No podré ir"><label data-i18n="t43" for="r-no">No podré ir</label>
           </div>
         </fieldset>
         <fieldset class="field">
-          <legend>¿Traerá acompañante (+1)?</legend>
+          <legend data-i18n="t44">¿Traerá acompañante (+1)?</legend>
           <div class="choices">
-            <input type="radio" name="acompanante" id="a-si" value="Sí" required><label for="a-si">Sí</label>
-            <input type="radio" name="acompanante" id="a-no" value="No"><label for="a-no">No</label>
+            <input type="radio" name="acompanante" id="a-si" value="Sí" required><label data-i18n="t45" for="a-si">Sí</label>
+            <input type="radio" name="acompanante" id="a-no" value="No"><label data-i18n="t46" for="a-no">No</label>
           </div>
         </fieldset>
         <div class="field plusone" id="plusone">
-          <label for="f-plus">Nombre de su acompañante</label>
+          <label data-i18n="t47" for="f-plus">Nombre de su acompañante</label>
           <input type="text" id="f-plus" name="nombreAcompanante" placeholder="Nombre y apellido" autocapitalize="words">
         </div>
         <p class="form-msg" id="form-msg" role="status"></p>
-        <button type="submit" class="btn">Enviar confirmación</button>
+        <button data-i18n="t48" type="submit" class="btn">Enviar confirmación</button>
       </form>
       <div class="thanks" id="thanks" role="status">
-        <h3>¡Gracias!</h3>
-        <p class="lead" id="thanks-text">Recibimos su confirmación.</p>
+        <h3 data-i18n="t49">¡Gracias!</h3>
+        <p data-i18n="t50" class="lead" id="thanks-text">Recibimos su confirmación.</p>
       </div>
     </div>
   </div>
@@ -544,29 +555,29 @@ footer .tiny{margin-top:60px;font-size:11px;letter-spacing:.2em;text-transform:u
 <section class="stay" id="alojamiento">
   <div class="wrap">
     <div>
-      <p class="eyebrow rv">Hospedaje</p>
-      <h2 class="rv d1">Dónde <em>hospedarse</em></h2>
-      <p class="lead rv d2">Les recomendamos hospedarse en el centro de Madrid: zonas con muchísimos restaurantes, museos, tiendas y rincones para pasear y disfrutar la ciudad.</p>
+      <p data-i18n="t3" class="eyebrow rv">Hospedaje</p>
+      <h2 data-i18n="t51" class="rv d1">Dónde <em>hospedarse</em></h2>
+      <p data-i18n="t52" class="lead rv d2">Les recomendamos hospedarse en el centro de Madrid: zonas con muchísimos restaurantes, museos, tiendas y rincones para pasear y disfrutar la ciudad.</p>
       <div class="zones rv d2"><span>Salamanca</span><span>Justicia</span><span>Retiro</span><span>Chamberí</span></div>
-      <div class="distance rv d3"><b>35′</b><span>en auto, aproximadamente, del centro de Madrid a La Quinta del Jarama.</span></div>
+      <div class="distance rv d3"><b>35′</b><span data-i18n="t53">en auto, aproximadamente, del centro de Madrid a La Quinta del Jarama.</span></div>
     </div>
     <div>
-      <p class="eyebrow rv" style="margin-bottom:22px">Hoteles con convenio</p>
+      <p data-i18n="t54" class="eyebrow rv" style="margin-bottom:22px">Hoteles con convenio</p>
       <article class="hotel rv d1">
-        <div class="off">10%<small>descuento</small></div>
+        <div class="off">10%<small data-i18n="t55">descuento</small></div>
         <h3>H10 Puerta de Alcalá</h3>
-        <p class="where">A 10 minutos en auto de la iglesia</p>
-        <div class="code"><code>NyE170426</code><button class="copy" data-copy="NyE170426">Copiar</button></div>
-        <p class="how">Ingrese el código al reservar en su página web.</p>
-        <div class="hotel-acts"><a class="link" href="https://www.h10hotels.com/es/hoteles-madrid/h10-puerta-de-alcala" target="_blank" rel="noopener">Ver hotel y reservar</a></div>
+        <p data-i18n="t56" class="where">A 10 minutos en auto de la iglesia</p>
+        <div class="code"><code>NyE170426</code><button data-i18n="t58" class="copy" data-copy="NyE170426">Copiar</button></div>
+        <p data-i18n="t59" class="how">Ingrese el código al reservar en su página web.</p>
+        <div class="hotel-acts"><a data-i18n="t60" class="link" href="https://www.h10hotels.com/es/hoteles-madrid/h10-puerta-de-alcala" target="_blank" rel="noopener">Ver hotel y reservar</a></div>
       </article>
       <article class="hotel rv d2">
-        <div class="off">10%<small>descuento</small></div>
+        <div class="off">10%<small data-i18n="t55">descuento</small></div>
         <h3>Hotel El Sardinero Alonso Martínez</h3>
-        <p class="where">A 5 minutos en auto de la iglesia</p>
-        <div class="code"><code>BODANICOLEYESTEBANABRIL2027</code><button class="copy" data-copy="BODANICOLEYESTEBANABRIL2027">Copiar</button></div>
-        <p class="how">Reserve escribiendo a <a href="mailto:madrid-reservas@sardinerohoteles.com?subject=Reserva%20boda%20Nicole%20y%20Esteban%20-%20c%C3%B3digo%20BODANICOLEYESTEBANABRIL2027&body=A%20la%20atenci%C3%B3n%20de%20Gregori%20Mayor%3A%0A%0A">madrid-reservas@sardinerohoteles.com</a>, a la atención de Gregori Mayor, indicando el código.</p>
-        <div class="hotel-acts"><a class="link" href="https://www.hotelsardineromadrid.com/" target="_blank" rel="noopener">Ver hotel</a><a class="link" href="mailto:madrid-reservas@sardinerohoteles.com?subject=Reserva%20boda%20Nicole%20y%20Esteban%20-%20c%C3%B3digo%20BODANICOLEYESTEBANABRIL2027&body=A%20la%20atenci%C3%B3n%20de%20Gregori%20Mayor%3A%0A%0A">Escribir para reservar</a></div>
+        <p data-i18n="t57" class="where">A 5 minutos en auto de la iglesia</p>
+        <div class="code"><code>BODANICOLEYESTEBANABRIL2027</code><button data-i18n="t58" class="copy" data-copy="BODANICOLEYESTEBANABRIL2027">Copiar</button></div>
+        <p data-i18n="t61" class="how">Reserve escribiendo a <a href="mailto:madrid-reservas@sardinerohoteles.com?subject=Reserva%20boda%20Nicole%20y%20Esteban%20-%20c%C3%B3digo%20BODANICOLEYESTEBANABRIL2027&body=A%20la%20atenci%C3%B3n%20de%20Gregori%20Mayor%3A%0A%0A">madrid-reservas@sardinerohoteles.com</a>, a la atención de Gregori Mayor, indicando el código.</p>
+        <div class="hotel-acts"><a data-i18n="t62" class="link" href="https://www.hotelsardineromadrid.com/" target="_blank" rel="noopener">Ver hotel</a><a data-i18n="t63" class="link" href="mailto:madrid-reservas@sardinerohoteles.com?subject=Reserva%20boda%20Nicole%20y%20Esteban%20-%20c%C3%B3digo%20BODANICOLEYESTEBANABRIL2027&body=A%20la%20atenci%C3%B3n%20de%20Gregori%20Mayor%3A%0A%0A">Escribir para reservar</a></div>
       </article>
     </div>
   </div>
@@ -574,34 +585,34 @@ footer .tiny{margin-top:60px;font-size:11px;letter-spacing:.2em;text-transform:u
 
 <section class="beauty" id="belleza">
   <div class="wrap">
-    <p class="eyebrow rv">Peinado y maquillaje</p>
-    <h2 class="rv d1">Para estar <em>perfectas</em></h2>
-    <p class="lead rv d2">Algunos profesionales de confianza en Madrid. Les recomendamos reservar con tiempo.</p>
+    <p data-i18n="t4" class="eyebrow rv">Peinado y maquillaje</p>
+    <h2 data-i18n="t64" class="rv d1">Para estar <em>perfectas</em></h2>
+    <p data-i18n="t65" class="lead rv d2">Algunos profesionales de confianza en Madrid. Les recomendamos reservar con tiempo.</p>
     <div class="beauty-grid">
       <article class="artist rv">
         <span class="n">i.</span>
         <h3>Hola Pepa</h3>
-        <p class="tag">Peinado<br><em>Va a su hotel</em></p>
+        <p data-i18n="t66" class="tag">Peinado<br><em>Va a su hotel</em></p>
         <div class="acts">
           <a class="link" href="https://wa.me/34663202896" target="_blank" rel="noopener">WhatsApp</a>
-          <a class="link" href="tel:+34663202896">Llamar</a>
+          <a data-i18n="t70" class="link" href="tel:+34663202896">Llamar</a>
           <a class="link" href="https://www.holapepa.com/collections/peluqueria" target="_blank" rel="noopener">Web</a>
         </div>
       </article>
       <article class="artist rv d1">
         <span class="n">ii.</span>
         <h3>Goyo Acevedo</h3>
-        <p class="tag">Peinado y maquillaje<br><em>Va a su hotel</em></p>
+        <p data-i18n="t67" class="tag">Peinado y maquillaje<br><em>Va a su hotel</em></p>
         <div class="acts">
           <a class="link" href="https://wa.me/34619893449" target="_blank" rel="noopener">WhatsApp</a>
-          <a class="link" href="tel:+34619893449">Llamar</a>
+          <a data-i18n="t70" class="link" href="tel:+34619893449">Llamar</a>
           <a class="link" href="https://www.instagram.com/goyoacevedo/" target="_blank" rel="noopener">Instagram</a>
         </div>
       </article>
       <article class="artist rv d2">
         <span class="n">iii.</span>
         <h3>Tacha</h3>
-        <p class="tag">Maquillaje y uñas</p>
+        <p data-i18n="t68" class="tag">Maquillaje y uñas</p>
         <div class="acts">
           <a class="link" href="https://tacha.es/makeup-nails/" target="_blank" rel="noopener">Web</a>
         </div>
@@ -609,7 +620,7 @@ footer .tiny{margin-top:60px;font-size:11px;letter-spacing:.2em;text-transform:u
       <article class="artist rv d3">
         <span class="n">iv.</span>
         <h3>Gabriel Llano</h3>
-        <p class="tag">Maquillaje</p>
+        <p data-i18n="t69" class="tag">Maquillaje</p>
         <div class="acts">
           <a class="link" href="https://www.gabrielllano.com/makeup-artist-madrid/" target="_blank" rel="noopener">Web</a>
         </div>
@@ -622,39 +633,39 @@ footer .tiny{margin-top:60px;font-size:11px;letter-spacing:.2em;text-transform:u
   <div class="wrap">
     <div class="route-head">
       <div>
-        <p class="eyebrow rv">Recomendaciones</p>
-        <h2 class="rv d1">La ruta de <em>Nicole y Esteban</em></h2>
+        <p data-i18n="t71" class="eyebrow rv">Recomendaciones</p>
+        <h2 data-i18n="t72" class="rv d1">La ruta de <em>Nicole y Esteban</em></h2>
       </div>
-      <p class="lead rv d2">Si se quedan unos días en Madrid, les compartimos nuestros lugares favoritos: los de las primeras citas, los de siempre y los que nos han visto crecer como pareja.</p>
+      <p data-i18n="t73" class="lead rv d2">Si se quedan unos días en Madrid, les compartimos nuestros lugares favoritos: los de las primeras citas, los de siempre y los que nos han visto crecer como pareja.</p>
     </div>
     <ol class="stops" id="stops"></ol>
-    <p class="route-note rv">Toque cualquier lugar para abrirlo en Google Maps.</p>
+    <p data-i18n="t74" class="route-note rv">Toque cualquier lugar para abrirlo en Google Maps.</p>
   </div>
 </section>
 
 <section class="gifts" id="regalos">
   <div class="wrap">
-    <p class="eyebrow rv">Regalos</p>
-    <h2 class="rv d1">Tu presencia, <em>nuestro mayor regalo</em></h2>
-    <p class="lead rv d2">Tu presencia es lo más importante y si quieres darnos un regalo, aquí te dejamos nuestros datos.</p>
+    <p data-i18n="t6" class="eyebrow rv">Regalos</p>
+    <h2 data-i18n="t75" class="rv d1">Tu presencia, <em>nuestro mayor regalo</em></h2>
+    <p data-i18n="t76" class="lead rv d2">Tu presencia es lo más importante y si quieres darnos un regalo, aquí te dejamos nuestros datos.</p>
     <div class="gift-cards">
       <div class="gcard bank rv">
-        <span class="eyebrow">Datos bancarios</span>
-        <div class="bank-row"><div><small>Titular</small><span id="bank-holder">Nicole Medina McGowan</span></div></div>
-        <div class="bank-row"><div><small>IBAN</small><span>ES48 1583 0001 1390 5846 6678</span></div><button class="copy" data-copy="ES4815830001139058466678">Copiar</button></div>
-        <div class="bank-row"><div><small>SWIFT / BIC</small><span>REVOESM2</span></div><button class="copy" data-copy="REVOESM2">Copiar</button></div>
-        <div class="bank-row"><div><small>Banco</small><span>Revolut Bank UAB, Sucursal en España</span></div></div>
-        <div class="bank-row"><div><small>Dirección del banco</small><span>C/ Príncipe de Vergara 132, 4ª planta, 28002 Madrid, España</span></div></div>
-        <div class="bank-row"><div><small>Moneda de la cuenta</small><span>Euros (EUR)</span></div></div>
-        <div class="bank-row"><div><small>Concepto sugerido</small><span>Regalo boda Nicole y Esteban</span></div></div>
-        <button class="btn copy-all" type="button" data-copy-all>Copiar todos los datos</button>
+        <span data-i18n="t77" class="eyebrow">Datos bancarios</span>
+        <div class="bank-row"><div><small data-i18n="t78">Titular</small><span id="bank-holder">Nicole Medina McGowan</span></div></div>
+        <div class="bank-row"><div><small>IBAN</small><span>ES48 1583 0001 1390 5846 6678</span></div><button data-i18n="t58" class="copy" data-copy="ES4815830001139058466678">Copiar</button></div>
+        <div class="bank-row"><div><small>SWIFT / BIC</small><span>REVOESM2</span></div><button data-i18n="t58" class="copy" data-copy="REVOESM2">Copiar</button></div>
+        <div class="bank-row"><div><small data-i18n="t79">Banco</small><span>Revolut Bank UAB, Sucursal en España</span></div></div>
+        <div class="bank-row"><div><small data-i18n="t80">Dirección del banco</small><span data-i18n="t81">C/ Príncipe de Vergara 132, 4ª planta, 28002 Madrid, España</span></div></div>
+        <div class="bank-row"><div><small data-i18n="t82">Moneda de la cuenta</small><span>Euros (EUR)</span></div></div>
+        <div class="bank-row"><div><small data-i18n="t83">Concepto sugerido</small><span data-i18n="t84">Regalo boda Nicole y Esteban</span></div></div>
+        <button data-i18n="t85" class="btn copy-all" type="button" data-copy-all>Copiar todos los datos</button>
         <details class="intl">
-          <summary>¿Envía desde México u otro país?</summary>
+          <summary data-i18n="t86">¿Envía desde México u otro país?</summary>
           <ul>
-            <li>Haga una <strong>transferencia internacional (SWIFT)</strong> con el IBAN y el código SWIFT/BIC de arriba. El país del banco es <strong>España</strong>.</li>
-            <li>Si su banco lo permite, envíe en <strong>euros (EUR)</strong>; así evita una doble conversión de moneda.</li>
-            <li>Si le dan a elegir quién paga las comisiones, la opción <strong>«OUR»</strong> hace que nos llegue el monto completo.</li>
-            <li>Servicios como <strong>Revolut</strong> o <strong>Wise</strong> suelen ser más rápidos y baratos que una transferencia bancaria tradicional.</li>
+            <li data-i18n="t87">Haga una <strong>transferencia internacional (SWIFT)</strong> con el IBAN y el código SWIFT/BIC de arriba. El país del banco es <strong>España</strong>.</li>
+            <li data-i18n="t88">Si su banco lo permite, envíe en <strong>euros (EUR)</strong>; así evita una doble conversión de moneda.</li>
+            <li data-i18n="t89">Si le dan a elegir quién paga las comisiones, la opción <strong>«OUR»</strong> hace que nos llegue el monto completo.</li>
+            <li data-i18n="t90">Servicios como <strong>Revolut</strong> o <strong>Wise</strong> suelen ser más rápidos y baratos que una transferencia bancaria tradicional.</li>
           </ul>
         </details>
       </div>
@@ -666,27 +677,101 @@ footer .tiny{margin-top:60px;font-size:11px;letter-spacing:.2em;text-transform:u
   <div class="wrap">
     <p class="big">Nicole <em>&amp;</em> Esteban</p>
     <p class="when">17 · 04 · 2027 — Madrid</p>
-    <p class="tiny">Con muchas ganas de celebrar con ustedes</p>
+    <p data-i18n="t91" class="tiny">Con muchas ganas de celebrar con ustedes</p>
   </div>
 </footer>
 
 <div class="sheet" id="cal-sheet" aria-hidden="true">
   <div class="sheet-bg" data-close></div>
   <div class="sheet-panel" role="dialog" aria-modal="true" aria-labelledby="cal-title">
-    <p class="eyebrow">Agregar al calendario</p>
-    <h3 id="cal-title">Misa</h3>
+    <p data-i18n="t30" class="eyebrow">Agregar al calendario</p>
+    <h3 data-i18n="t27" id="cal-title">Misa</h3>
     <div class="sheet-opts">
-      <a id="cal-apple" class="sheet-opt" href="#"><span>Calendario de Apple</span><i>→</i></a>
+      <a id="cal-apple" class="sheet-opt" href="#"><span data-i18n="t92">Calendario de Apple</span><i>→</i></a>
       <a id="cal-google" class="sheet-opt" href="#" target="_blank" rel="noopener"><span>Google Calendar</span><i>→</i></a>
       <a id="cal-outlook" class="sheet-opt" href="#" target="_blank" rel="noopener"><span>Outlook</span><i>→</i></a>
     </div>
-    <button class="sheet-close" type="button" data-close>Cerrar</button>
+    <button data-i18n="t93" class="sheet-close" type="button" data-close>Cerrar</button>
   </div>
 </div>
-<a href="#confirmar" class="cta-m" id="cta-m" aria-label="Confirmar asistencia"><span>¿Nos acompaña?</span><em>Confirmar</em></a>
-<div class="toast" id="toast">Copiado</div>
+<a href="#confirmar" class="cta-m" id="cta-m" aria-label="Confirmar asistencia"><span data-i18n="t94">¿Nos acompaña?</span><em data-i18n="t2">Confirmar</em></a>
+<div data-i18n="t95" class="toast" id="toast">Copiado</div>
 
+<script src="en.js"></script>
 <script>
+/* ============================================================
+   IDIOMA / LANGUAGE (ES · EN-GB)
+   Orden: ?lang=en|es en la URL → elección guardada → país (IP) → idioma del navegador.
+   Los textos en español están en el HTML; los ingleses, aquí.
+   ============================================================ */
+const I18N_EN = window.I18N_EN || {};
+const STR = {
+  es:{copy:'Copiar',copyAll:'Copiar todos los datos',copied:'¡Copiado!',copiedAll:'¡Datos copiados!',copying:'Copiando…',manual:'Copie a mano',
+      toastOk:'Copiado al portapapeles',toastHold:'Mantenga presionado el texto para copiarlo',
+      errName:'Por favor, escriba su nombre.',errEmail:'Por favor, revise su correo electrónico.',errAll:'Por favor, responda todas las preguntas.',
+      errPlus:'Por favor, escriba el nombre de su acompañante.',send:'Enviar confirmación',sending:'Enviando…',
+      errSend:'No pudimos enviar su confirmación. Revise su conexión e inténtelo de nuevo.',
+      thanksYes:n=>`¡Qué emoción, ${n}! Nos vemos el 17 de abril.`,thanksNo:n=>`Gracias por avisarnos, ${n}. Lamentamos mucho que no pueda acompañarnos.`,
+      calMisa:'Misa',calFiesta:'Celebración',evMisa:'Boda Nicole y Esteban · Misa',evFiesta:'Boda Nicole y Esteban · Celebración',
+      details:'Dress code: Formal. Toda la información en nicoleyesteban.com'},
+  en:{copy:'Copy',copyAll:'Copy all details',copied:'Copied!',copiedAll:'Details copied!',copying:'Copying…',manual:'Copy manually',
+      toastOk:'Copied to clipboard',toastHold:'Press and hold the text to copy it',
+      errName:'Please enter your name.',errEmail:'Please check your email address.',errAll:'Please answer all the questions.',
+      errPlus:'Please enter your plus-one’s name.',send:'Send RSVP',sending:'Sending…',
+      errSend:'We couldn’t send your RSVP. Please check your connection and try again.',
+      thanksYes:n=>`How exciting, ${n}! See you on 17 April.`,thanksNo:n=>`Thank you for letting us know, ${n}. We’re so sorry you can’t make it.`,
+      calMisa:'Mass',calFiesta:'Reception',evMisa:'Nicole & Esteban’s wedding · Mass',evFiesta:'Nicole & Esteban’s wedding · Reception',
+      details:'Dress code: Formal. All the details at nicoleyesteban.com'}
+};
+const ATTRS = [
+  ['.mono','aria-label','Inicio','Home'],
+  ['#burger','aria-label','Abrir menú','Open menu'],
+  ['#countdown','aria-label','Cuenta atrás','Countdown'],
+  ['#cta-m','aria-label','Confirmar asistencia','RSVP'],
+  ['#f-nombre','placeholder','Su nombre completo','Your full name'],
+  ['#f-email','placeholder','su@correo.com','you@email.com'],
+  ['#f-plus','placeholder','Nombre y apellido','Full name']
+];
+const HISPANIC = new Set(['ES','MX','AR','BO','CL','CO','CR','CU','DO','EC','SV','GQ','GT','HN','NI','PA','PY','PE','PR','UY','VE']);
+let LANG = 'es', userChose = false, onLang = [];
+const t = k => STR[LANG][k];
+const ES_HTML = {};
+document.querySelectorAll('[data-i18n]').forEach(el=>{const k=el.dataset.i18n;if(!(k in ES_HTML))ES_HTML[k]=el.innerHTML});
+function applyLang(l){
+  LANG = l === 'en' ? 'en' : 'es';
+  document.documentElement.lang = LANG === 'en' ? 'en-GB' : 'es';
+  document.querySelectorAll('[data-i18n]').forEach(el=>{
+    const k=el.dataset.i18n, h = LANG==='en' ? I18N_EN[k] : ES_HTML[k];
+    if(h!=null && el.innerHTML!==h) el.innerHTML=h;
+  });
+  ATTRS.forEach(([sel,attr,es,en])=>{const el=document.querySelector(sel);if(el)el.setAttribute(attr,LANG==='en'?en:es)});
+  document.querySelectorAll('.lang [data-lang]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===LANG)));
+  onLang.forEach(f=>f());
+}
+function initialLang(){
+  const q=(new URLSearchParams(location.search).get('lang')||'').toLowerCase();
+  if(q==='en'||q==='es')return {l:q,sure:true};
+  try{const sv=localStorage.getItem('nye-lang');if(sv==='en'||sv==='es')return {l:sv,sure:true}}catch(e){}
+  const nl=((navigator.languages&&navigator.languages[0])||navigator.language||'es');
+  return {l:/^es\b/i.test(nl)?'es':'en',sure:false};
+}
+function detectCountry(){
+  const ctrl=('AbortController' in window)?new AbortController():null;
+  const timer=setTimeout(()=>ctrl&&ctrl.abort(),3000);
+  fetch('https://get.geojs.io/v1/ip/country.json',{signal:ctrl&&ctrl.signal,cache:'no-store'})
+    .then(r=>r.json()).then(d=>{
+      const c=String((d&&d.country)||'').toUpperCase();
+      if(!c||userChose)return;
+      const l=HISPANIC.has(c)?'es':'en';
+      if(l!==LANG)applyLang(l);
+    }).catch(()=>{}).finally(()=>clearTimeout(timer));
+}
+document.querySelectorAll('.lang [data-lang]').forEach(b=>b.addEventListener('click',()=>{
+  userChose=true;
+  try{localStorage.setItem('nye-lang',b.dataset.lang)}catch(e){}
+  applyLang(b.dataset.lang);
+}));
+
 /* ============================================================
    FORMULARIO → GOOGLE SHEET (Google Apps Script, como en Lola y Fer)
    Pega aquí la URL de la "Aplicación web" de Apps Script (termina en /exec).
@@ -695,24 +780,30 @@ footer .tiny{margin-top:60px;font-size:11px;letter-spacing:.2em;text-transform:u
 const FORM_ENDPOINT = "https://script.google.com/macros/s/AKfycbwbtwlmaQo2Zl-Q9F8pKVuPsPqCmodONs8H31xZJItLwQ65XQqip7qAFYAwcATVe4pXcw/exec";
 
 const STOPS = [
-  ['Sal Mestiza','Donde todo empezó y nos conocimos'],
-  ['La Primera','Nuestra primera cita'],
-  ['Gota','Vinito, risas y buena música'],
-  ['Lobito de Mar','Donde Esteban conoció a sus suegros por primera vez'],
-  ['Fismuler','El sitio que nunca falla para llevar a la familia y a las visitas'],
-  ['Casa Benigna','Donde celebramos el cumpleaños de Esteban'],
-  ['Religion Coffee','Desayunos y pláticas interminables'],
-  ['Mune','Cena libanesa'],
-  ['Pimiento Verde','Donde se conocieron nuestros papás'],
-  ['Bonanza','Estudio de ejercicio y cafetería healthy, donde Nicole se desquita con Esteban poniéndolo a sufrir en clase de barre'],
-  ['Bea’s','El plan dominguero ideal: un vino y un helado'],
-  ['Frecuencia','Si salimos de fiesta, se atraviesa un espresso martini y una paloma']
+  ['Sal Mestiza','Donde todo empezó y nos conocimos','Where it all began, and where we met'],
+  ['La Primera','Nuestra primera cita','Our first date'],
+  ['Gota','Vinito, risas y buena música','Wine, laughter and good music'],
+  ['Lobito de Mar','Donde Esteban conoció a sus suegros por primera vez','Where Esteban met his in-laws for the first time'],
+  ['Fismuler','El sitio que nunca falla para llevar a la familia y a las visitas','Our never-fails spot for taking family and visitors'],
+  ['Casa Benigna','Donde celebramos el cumpleaños de Esteban','Where we celebrated Esteban’s birthday'],
+  ['Religion Coffee','Desayunos y pláticas interminables','Breakfasts and endless chats'],
+  ['Mune','Cena libanesa','Lebanese dinner'],
+  ['Pimiento Verde','Donde se conocieron nuestros papás','Where our parents met for the first time'],
+  ['Bonanza','Estudio de ejercicio y cafetería healthy, donde Nicole se desquita con Esteban poniéndolo a sufrir en clase de barre','Fitness studio and healthy café, where Nicole gets her own back on Esteban by making him suffer in barre class'],
+  ['Bea’s','El plan dominguero ideal: un vino y un helado','The perfect Sunday plan: a glass of wine and an ice cream'],
+  ['Frecuencia','Si salimos de fiesta, se atraviesa un espresso martini y una paloma','If we go out partying, an espresso martini and a paloma are bound to appear']
 ];
 const roman=['i','ii','iii','iv','v','vi','vii','viii','ix','x','xi','xii'];
-document.getElementById('stops').innerHTML = STOPS.map((s,i)=>`
-  <li class="stop rv${i%2?' d1':''}"><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s[0]+' Madrid')}" target="_blank" rel="noopener">
-    <span class="num">${roman[i]}.</span><h3>${s[0]}</h3><span class="arrow">↗</span><p>${s[1]}</p>
+const stopsEl=document.getElementById('stops');
+function renderStops(){
+  const seen=stopsEl.children.length>0;
+  stopsEl.innerHTML = STOPS.map((s,i)=>`
+  <li class="stop rv${i%2?' d1':''}${seen?' in':''}"><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s[0]+' Madrid')}" target="_blank" rel="noopener">
+    <span class="num">${roman[i]}.</span><h3>${s[0]}</h3><span class="arrow">↗</span><p>${LANG==='en'?s[2]:s[1]}</p>
   </a></li>`).join('');
+}
+renderStops();
+onLang.push(()=>{renderStops();if(typeof io!=='undefined')stopsEl.querySelectorAll('.rv:not(.in)').forEach(el=>io.observe(el))});
 
 /* NAV */
 const nav=document.getElementById('nav'),burger=document.getElementById('burger');
@@ -785,10 +876,9 @@ function copyAsync(v){
   ]);
 }
 function setBtn(b,label,state){
-  if(!b.dataset.label)b.dataset.label=b.textContent;
   b.textContent=label;b.classList.remove('ok','fail');if(state)b.classList.add(state);
   clearTimeout(b._t);
-  if(state)b._t=setTimeout(()=>{b.textContent=b.dataset.label;b.classList.remove('ok','fail')},2200);
+  if(state)b._t=setTimeout(()=>{b.textContent=b.hasAttribute('data-copy-all')?t('copyAll'):t('copy');b.classList.remove('ok','fail')},2200);
 }
 function selectVisible(b){
   const el=b.closest('.code,.bank-row')&&b.closest('.code,.bank-row').querySelector('code,span');
@@ -796,33 +886,32 @@ function selectVisible(b){
 }
 async function doCopy(b,v,okLabel){
   b.classList.add('press');setTimeout(()=>b.classList.remove('press'),180);
-  if(copySync(v)){setBtn(b,okLabel,'ok');showToast('Copiado al portapapeles');return}
-  setBtn(b,'Copiando…');
-  if(await copyAsync(v)){setBtn(b,okLabel,'ok');showToast('Copiado al portapapeles');return}
-  setBtn(b,'Copie a mano','fail');selectVisible(b);showToast('Mantenga presionado el texto para copiarlo');
+  if(copySync(v)){setBtn(b,okLabel,'ok');showToast(t('toastOk'));return}
+  setBtn(b,t('copying'));
+  if(await copyAsync(v)){setBtn(b,okLabel,'ok');showToast(t('toastOk'));return}
+  setBtn(b,t('manual'),'fail');selectVisible(b);showToast(t('toastHold'));
 }
-document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();doCopy(b,b.dataset.copy.replace(/\s/g,''),'¡Copiado!')}));
+document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();doCopy(b,b.dataset.copy.replace(/\s/g,''),t('copied'))}));
 document.querySelectorAll('[data-copy-all]').forEach(b=>b.addEventListener('click',e=>{
   e.preventDefault();
   const rows=[...document.querySelectorAll('.gcard.bank .bank-row')].map(r=>r.querySelector('small').textContent+': '+r.querySelector('span').textContent);
-  doCopy(b,rows.join('\n'),'¡Datos copiados!');
+  doCopy(b,rows.join('\n'),t('copiedAll'));
 }));
 
 /* CALENDARIO */
 const EVENTS={
-  misa:{t:'Boda Nicole y Esteban · Misa',title:'Misa',file:'misa.ics',s:'20270417T103000Z',e:'20270417T113000Z',l:'Parroquia de la Milagrosa, Calle de García de Paredes 45, 28010 Madrid'},
-  fiesta:{t:'Boda Nicole y Esteban · Celebración',title:'Celebración',file:'celebracion.ics',s:'20270417T120000Z',e:'20270417T230000Z',l:'La Quinta del Jarama, A-1 km 26, 28702 San Sebastián de los Reyes, Madrid'}
+  misa:{tk:'evMisa',title:'calMisa',file:'misa.ics',s:'20270417T103000Z',e:'20270417T113000Z',l:'Parroquia de la Milagrosa, Calle de García de Paredes 45, 28010 Madrid'},
+  fiesta:{tk:'evFiesta',title:'calFiesta',file:'celebracion.ics',s:'20270417T120000Z',e:'20270417T230000Z',l:'La Quinta del Jarama, A-1 km 26, 28702 San Sebastián de los Reyes, Madrid'}
 };
-const DETAILS='Dress code: Formal. Toda la información en la web de la boda.';
 const iso=z=>z.replace(/(\d{4})(\d{2})(\d{2})T(\d{2})(\d{2})(\d{2})Z/,'$1-$2-$3T$4:$5:$6Z');
 const sheet=document.getElementById('cal-sheet');
 const ua=navigator.userAgent,isApple=/iPhone|iPad|iPod|Macintosh/.test(ua),isAndroid=/Android/.test(ua);
 function openCal(k){
-  const x=EVENTS[k];
-  document.getElementById('cal-title').textContent=x.title;
+  const x=EVENTS[k],xt=t(x.tk),DETAILS=t('details');
+  document.getElementById('cal-title').textContent=t(x.title);
   document.getElementById('cal-apple').href=x.file;
-  document.getElementById('cal-google').href='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(x.t)+'&dates='+x.s+'/'+x.e+'&location='+encodeURIComponent(x.l)+'&details='+encodeURIComponent(DETAILS)+'&ctz=Europe/Madrid';
-  document.getElementById('cal-outlook').href='https://outlook.live.com/calendar/0/action/compose?subject='+encodeURIComponent(x.t)+'&startdt='+encodeURIComponent(iso(x.s))+'&enddt='+encodeURIComponent(iso(x.e))+'&location='+encodeURIComponent(x.l)+'&body='+encodeURIComponent(DETAILS);
+  document.getElementById('cal-google').href='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(xt)+'&dates='+x.s+'/'+x.e+'&location='+encodeURIComponent(x.l)+'&details='+encodeURIComponent(DETAILS)+'&ctz=Europe/Madrid';
+  document.getElementById('cal-outlook').href='https://outlook.live.com/calendar/0/action/compose?subject='+encodeURIComponent(xt)+'&startdt='+encodeURIComponent(iso(x.s))+'&enddt='+encodeURIComponent(iso(x.e))+'&location='+encodeURIComponent(x.l)+'&body='+encodeURIComponent(DETAILS);
   const opts=document.querySelector('.sheet-opts'),ap=document.getElementById('cal-apple'),go=document.getElementById('cal-google');
   ap.classList.remove('first');go.classList.remove('first');
   if(isAndroid){opts.prepend(go);go.classList.add('first')}else{opts.prepend(ap);if(isApple)ap.classList.add('first')}
@@ -841,18 +930,18 @@ form.addEventListener('submit',e=>{
   e.preventDefault();
   const fd=new FormData(form);
   const nombre=(fd.get('nombre')||'').trim(),email=(fd.get('email')||'').trim();
-  if(!nombre){msg.textContent='Por favor, escriba su nombre.';return}
-  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){msg.textContent='Por favor, revise su correo electrónico.';return}
-  for(const k of ['boda','rompehielos','acompanante']) if(!fd.get(k)){msg.textContent='Por favor, responda todas las preguntas.';return}
-  if(fd.get('acompanante')==='Sí'&&!(fd.get('nombreAcompanante')||'').trim()){msg.textContent='Por favor, escriba el nombre de su acompañante.';return}
+  if(!nombre){msg.textContent=t('errName');return}
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){msg.textContent=t('errEmail');return}
+  for(const k of ['boda','rompehielos','acompanante']) if(!fd.get(k)){msg.textContent=t('errAll');return}
+  if(fd.get('acompanante')==='Sí'&&!(fd.get('nombreAcompanante')||'').trim()){msg.textContent=t('errPlus');return}
   msg.textContent='';
 
   const done=()=>{
     form.style.display='none';ctaHidden=true;upd();
     document.getElementById('thanks').style.display='block';
-    document.getElementById('thanks-text').textContent = fd.get('boda')==='Sí, ahí estaré'
-      ? `¡Qué emoción, ${nombre.split(' ')[0]}! Nos vemos el 17 de abril.`
-      : `Gracias por avisarnos, ${nombre.split(' ')[0]}. Lamentamos mucho que no pueda acompañarnos.`;
+    const first=nombre.split(' ')[0],yes=fd.get('boda')==='Sí, ahí estaré';
+    const paint=()=>{document.getElementById('thanks-text').textContent=yes?t('thanksYes')(first):t('thanksNo')(first)};
+    paint();onLang.push(paint);
   };
   const payload={
     nombre,
@@ -865,15 +954,18 @@ form.addEventListener('submit',e=>{
   if(!FORM_ENDPOINT){console.warn('FORM_ENDPOINT sin configurar: no se guarda la respuesta');done();return}
 
   const btn=form.querySelector('button[type=submit]');
-  btn.disabled=true;btn.textContent='Enviando…';
+  btn.disabled=true;btn.textContent=t('sending');
   fetch(FORM_ENDPOINT,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(payload)})
     .then(done)
     .catch(err=>{
       console.error('Error enviando el formulario',err);
-      btn.disabled=false;btn.textContent='Enviar confirmación';
-      msg.textContent='No pudimos enviar su confirmación. Revise su conexión e inténtelo de nuevo.';
+      btn.disabled=false;btn.textContent=t('send');
+      msg.textContent=t('errSend');
     });
 });
+
+/* Idioma inicial */
+(function(){const i=initialLang();applyLang(i.l);if(!i.sure)detectCountry();})();
 </script>
 </body>
 </html>
